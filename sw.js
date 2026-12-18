@@ -2,7 +2,8 @@
 // Ao alterar arquivos, troque a versão abaixo (ex.: -v2, -v3...) para o
 // aparelho pegar a versão nova em vez de ficar preso na antiga em cache.
 const PREFIXO = 'calc-furos-balanceamento-';
-const VERSAO = PREFIXO + 'v1';
+// Cache interno: esta versão é separada da versão mostrada na capa.
+const VERSAO = PREFIXO + 'v2';
 const ARQUIVOS = [
   './', 'index.html', 'manifest.webmanifest',
   'icons/apple-touch-icon.png', 'icons/icon-192.png', 'icons/icon-512.png',
